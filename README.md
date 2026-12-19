@@ -3,7 +3,7 @@
 **Full-Stack Developer** · Laravel · Node.js · Python · PostgreSQL · AI integration  
 Navi Mumbai, India · **Open to full-time roles** (Navi Mumbai on-site/hybrid, or remote) · can join immediately
 
-I'm a self-taught developer who learns by shipping. At Dhyaan Enterprises, a real estate brokerage in Vashi, I build the internal systems the sales team uses every day: the CRM, lead dialler, reports and AI tools.
+I'm a self-taught developer who learns by shipping. At Dhyaan Enterprises, a real estate brokerage in Vashi, I built the internal systems its sales team uses every day: the CRM, lead dialler, reports and AI tools.
 
 📫 pawarharshad950@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/harshad-pawar-101958300/)
 
@@ -11,8 +11,8 @@ I'm a self-taught developer who learns by shipping. At Dhyaan Enterprises, a rea
 
 ### 💼 Experience
 
-**Full-Stack Developer, Dhyaan Enterprises** (Oct 2026 – present)  
-Building and running the company's Laravel CRM ([crm.dhyaanenterprises.in](https://crm.dhyaanenterprises.in)): about 28 modules, 5 roles, WhatsApp Cloud API, 539 tests. Also built 2 property landing pages and a Claude ad-designer agent, and fixed the company domain's DNS (broken nameservers) and set up the HTTPS subdomains.
+**Full-Stack Developer, Dhyaan Enterprises** (Oct – Dec 2026)  
+Built and ran the company's Laravel 13 CRM ([crm.dhyaanenterprises.in](https://crm.dhyaanenterprises.in)): about 28 modules, 5 roles, WhatsApp Cloud API, 539 tests. Also built 2 property landing pages and a Claude ad-designer agent, and fixed the company domain's DNS (broken nameservers) and set up the HTTPS subdomains.
 
 **Software Development Intern, Dhyaan Enterprises** (May – Aug 2026)  
 Built the first internal ERP/CRM in Node.js + PostgreSQL, plus an AI voice-calling pipeline for lead verification.
