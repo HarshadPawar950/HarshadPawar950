@@ -1,6 +1,6 @@
 # Hi, I'm Harshad Pawar 👋
 
-**Full-Stack Developer** · Laravel · Node.js · Python · PostgreSQL · AI integration
+**Full-Stack Developer** · Laravel · Node.js · Python · PostgreSQL · AI integration  
 Navi Mumbai, India · **Open to full-time roles** (Navi Mumbai on-site/hybrid, or remote) · can join immediately
 
 I'm a self-taught developer who learns by shipping. At Dhyaan Enterprises, a real estate brokerage in Vashi, I build the internal systems the sales team uses every day: the CRM, lead dialler, reports and AI tools.
@@ -11,10 +11,10 @@ I'm a self-taught developer who learns by shipping. At Dhyaan Enterprises, a rea
 
 ### 💼 Experience
 
-**Full-Stack Developer, Dhyaan Enterprises** (Oct 2026 – present)
+**Full-Stack Developer, Dhyaan Enterprises** (Oct 2026 – present)  
 Building the company's Laravel CRM: lead management, a pre-sales dialler, team dashboards and daily activity reports.
 
-**Software Development Intern, Dhyaan Enterprises** (May – Aug 2026)
+**Software Development Intern, Dhyaan Enterprises** (May – Aug 2026)  
 Built the first internal ERP/CRM in Node.js + PostgreSQL, plus an AI voice-calling pipeline for lead verification.
 
 ---
@@ -33,11 +33,11 @@ Built the first internal ERP/CRM in Node.js + PostgreSQL, plus an AI voice-calli
 
 ### 🛠️ Tech stack
 
-**Backend:** PHP / Laravel · Node.js / Express · Python / FastAPI · REST APIs · Webhooks
-**Databases:** PostgreSQL · SQLite · Supabase (RLS, Edge Functions)
-**Frontend:** JavaScript · HTML/CSS · Blade · EJS · PWA
-**AI:** LLM API integration (Claude) · voice AI (Bolna) · vision models · prompt design · RAG-style grounding
-**DevOps & tools:** Git · Linux VPS · nginx · PM2 · Docker · Render · Claude Code
+**Backend:** PHP / Laravel · Node.js / Express · Python / FastAPI · REST APIs · Webhooks  
+**Databases:** PostgreSQL · SQLite · Supabase (RLS, Edge Functions)  
+**Frontend:** JavaScript · HTML/CSS · Blade · EJS · PWA  
+**AI:** LLM API integration (Claude) · voice AI (Bolna) · vision models · prompt design · RAG-style grounding  
+**DevOps & tools:** Git · Linux VPS · nginx · PM2 · Docker · Render · Claude Code  
 
 ### 🤖 How I work with AI
 
